@@ -1,0 +1,73 @@
+body {
+  background-color: #c77a7a;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  /* vertical */
+  align-items: center;
+  /* horizontal */
+  flex-direction: column;
+  background-color: rgb(255, 209, 217);
+  width: 500px;
+  height: 450px;
+  margin: 0 auto;
+  margin-top: 50px;
+  border-radius: 20px;
+  box-shadow: rgba(240, 46, 170, 0.4) -5px 5px, rgba(240, 46, 170, 0.3) -10px 10px, rgba(240, 46, 170, 0.2) -15px 15px, rgba(240, 46, 170, 0.1) -20px 20px, rgba(240, 46, 170, 0.05) -25px 25px;
+}
+
+.perfil {
+  width: 220px;
+  height: 180px;
+  /* margin-left: 150px;
+  margin-right: 150px; */
+  /* margin-top: 15px; */
+  border-radius: 70px;
+}
+
+.texto {}
+
+h3, p {
+  text-align: center;
+  color: rgb(241, 120, 120);
+  line-height: 0%;
+}
+
+h3 {
+  font-size: 25px;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+p {
+  font-size: 16px;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  margin-top: 20px;
+}
+
+.icones {
+  text-align: center;
+}
+
+.github {
+  width: 60px;
+  height: 50px;
+  /* margin-left: 5px;
+  margin-right: 5px; */
+}
+
+.linkedin {
+  width: 60px;
+  height: 50px;
+  /* margin-left: 5px;
+margin-right: 5px; */
+}
+
+.email {
+  width: 60px;
+  height: 50px;
+  /* margin-left: 5px;
+  margin-right: 5px; */
+}
